@@ -44,6 +44,9 @@ https://mastodon.social/@vuhoangchienups/115573862881834779
 https://diigo.com/011ayfk
 https://band.us/page/99800567/post/16
 https://twitback.com/post/238414
+https://www.notebook.ai/documents/2114438
+https://boluudiennhayen.hashnode.dev/top-4-bo-luu-dien-nha-yen?showSharer=true
+
 
 
 
